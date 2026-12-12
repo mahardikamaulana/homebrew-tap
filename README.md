@@ -3,14 +3,9 @@
 ## Installation
 
 ```bash
-brew install --cask --no-quarantine mahardikamaulana/tap/notchnotch
-```
-
-Or tap first and install:
-
-```bash
 brew tap mahardikamaulana/tap
-brew install --cask --no-quarantine notchnotch
+brew trust mahardikamaulana/tap
+brew install --cask --no-quarantine mahardikamaulana/tap/notchnotch
 ```
 
 > **Note:** NotchNotch is currently distributed unsigned (no Apple Developer ID notarization). If installed without `--no-quarantine`, clear the quarantine attribute with:
