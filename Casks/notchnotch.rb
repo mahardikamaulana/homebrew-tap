@@ -2,10 +2,10 @@ cask "notchnotch" do
   version "0.2.0"
   sha256 "1177e44b4e4f35591fb753ff3c3f2852fb9bd2169c0221efc6bf34fdfdcb2651"
 
-  url "https://github.com/mahardikamaulana/NotchNotch/releases/download/v#{version}/NotchNotch.dmg"
+  url "https://github.com/mahardikamaulana/homebrew-tap/releases/download/v#{version}/NotchNotch.dmg"
   name "NotchNotch"
   desc "Dynamic Island-style Live Activities and alerts in the MacBook notch"
-  homepage "https://github.com/mahardikamaulana/NotchNotch"
+  homepage "https://github.com/mahardikamaulana/homebrew-tap"
 
   livecheck do
     url :url
